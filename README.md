@@ -25,6 +25,10 @@ make capture   # re-sample raw /metrics from every source into raw/
 make down      # delete the cluster
 ```
 
+## Docs
+
+- [How Pods run inside kind nodes](docs/how-kind-runs-pods.md): the node-as-container layers, Pod sandboxes and `pause`, kindnet routing, cgroups, and where kind differs from a real cluster, all shown with output from this cluster.
+
 ## Versions
 
 | Component | Version |
@@ -46,5 +50,6 @@ scripts/down.sh            delete the cluster
 manifests/                 metrics-reader ServiceAccount bound to the built-in system:monitoring role
 raw/                       captured exposition-format samples, one file per source, plus SERIES-COUNTS.md
 NOTES.md                   phase write-ups
+docs/                      explainers
 Makefile                   wrappers
 ```
