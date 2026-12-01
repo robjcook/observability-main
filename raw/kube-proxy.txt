@@ -1,0 +1,9 @@
+# HELP kubeproxy_sync_proxy_rules_duration_seconds [ALPHA] SyncProxyRules latency in seconds
+# TYPE kubeproxy_sync_proxy_rules_duration_seconds histogram
+kubeproxy_sync_proxy_rules_duration_seconds_bucket{ip_family="IPv4",le="0.001"} 0
+kubeproxy_sync_proxy_rules_duration_seconds_bucket{ip_family="IPv4",le="0.002"} 0
+kubeproxy_sync_proxy_rules_duration_seconds_bucket{ip_family="IPv4",le="0.004"} 0
+kubeproxy_sync_proxy_rules_duration_seconds_sum{ip_family="IPv4"} 0.530667794
+kubeproxy_sync_proxy_rules_duration_seconds_count{ip_family="IPv4"} 15
+kubeproxy_sync_proxy_rules_duration_seconds_sum{ip_family="IPv6"} 0.023903375
+kubeproxy_sync_proxy_rules_duration_seconds_count{ip_family="IPv6"} 1

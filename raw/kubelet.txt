@@ -1,0 +1,13 @@
+# HELP kubelet_pod_start_duration_seconds [ALPHA] Duration in seconds from kubelet seeing a pod for the first time to the pod starting to run
+# TYPE kubelet_pod_start_duration_seconds histogram
+kubelet_pod_start_duration_seconds_bucket{le="0.5"} 5
+kubelet_pod_start_duration_seconds_bucket{le="1"} 5
+kubelet_pod_start_duration_seconds_bucket{le="2"} 7
+kubelet_pod_start_duration_seconds_sum 10.523225211999998
+kubelet_pod_start_duration_seconds_count 10
+# HELP kubelet_running_containers [ALPHA] Number of containers currently running
+# TYPE kubelet_running_containers gauge
+kubelet_running_containers{container_state="running"} 5
+# HELP kubelet_running_pods [ALPHA] Number of pods that have a running pod sandbox
+# TYPE kubelet_running_pods gauge
+kubelet_running_pods 5

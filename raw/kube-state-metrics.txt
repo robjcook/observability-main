@@ -1,0 +1,30 @@
+# HELP kube_deployment_status_replicas_available [STABLE] The number of available replicas per deployment.
+# TYPE kube_deployment_status_replicas_available gauge
+kube_deployment_status_replicas_available{namespace="kube-system",deployment="metrics-server"} 1
+kube_deployment_status_replicas_available{namespace="local-path-storage",deployment="local-path-provisioner"} 1
+kube_deployment_status_replicas_available{namespace="phase1-capture",deployment="ksm-kube-state-metrics"} 1
+# HELP kube_deployment_spec_replicas [STABLE] Number of desired pods for a deployment.
+# TYPE kube_deployment_spec_replicas gauge
+kube_deployment_spec_replicas{namespace="kube-system",deployment="metrics-server"} 1
+kube_deployment_spec_replicas{namespace="local-path-storage",deployment="local-path-provisioner"} 1
+kube_deployment_spec_replicas{namespace="phase1-capture",deployment="ksm-kube-state-metrics"} 1
+# HELP kube_node_status_condition [STABLE] The condition of a cluster node.
+# TYPE kube_node_status_condition gauge
+kube_node_status_condition{node="obslab-worker",condition="MemoryPressure",status="true"} 0
+kube_node_status_condition{node="obslab-worker",condition="MemoryPressure",status="false"} 1
+kube_node_status_condition{node="obslab-worker",condition="MemoryPressure",status="unknown"} 0
+# HELP kube_pod_container_resource_requests [STABLE] The number of requested request resource by a container. It is recommended to use the kube_pod_resource_requests metric exposed by kube-scheduler instead, as it is more precise.
+# TYPE kube_pod_container_resource_requests gauge
+kube_pod_container_resource_requests{namespace="kube-system",pod="metrics-server-995d47bd7-tmw8m",uid="a7209f54-cc6d-43c5-9e46-bd085829eaf6",container="metrics-server",node="obslab-worker",resource="cpu",unit="core"} 0.1
+kube_pod_container_resource_requests{namespace="kube-system",pod="metrics-server-995d47bd7-tmw8m",uid="a7209f54-cc6d-43c5-9e46-bd085829eaf6",container="metrics-server",node="obslab-worker",resource="memory",unit="byte"} 2.097152e+08
+kube_pod_container_resource_requests{namespace="obslab",pod="podinfo-c6497595d-55vt7",uid="0c83d98c-9574-4205-84ed-fc9e74345c7f",container="podinfo",node="obslab-worker2",resource="cpu",unit="core"} 0.001
+# HELP kube_pod_container_status_restarts_total [STABLE] The number of container restarts per container.
+# TYPE kube_pod_container_status_restarts_total counter
+kube_pod_container_status_restarts_total{namespace="kube-system",pod="kube-proxy-8hjvk",uid="5615ec86-b635-4a71-9eac-ae3d27890a2c",container="kube-proxy"} 0
+kube_pod_container_status_restarts_total{namespace="kube-system",pod="metrics-server-995d47bd7-tmw8m",uid="a7209f54-cc6d-43c5-9e46-bd085829eaf6",container="metrics-server"} 0
+kube_pod_container_status_restarts_total{namespace="obslab",pod="podinfo-c6497595d-55vt7",uid="0c83d98c-9574-4205-84ed-fc9e74345c7f",container="podinfo"} 0
+# HELP kube_pod_status_phase [STABLE] The pods current phase.
+# TYPE kube_pod_status_phase gauge
+kube_pod_status_phase{namespace="kube-system",pod="kube-proxy-8hjvk",uid="5615ec86-b635-4a71-9eac-ae3d27890a2c",phase="Pending"} 0
+kube_pod_status_phase{namespace="kube-system",pod="kube-proxy-8hjvk",uid="5615ec86-b635-4a71-9eac-ae3d27890a2c",phase="Succeeded"} 0
+kube_pod_status_phase{namespace="kube-system",pod="kube-proxy-8hjvk",uid="5615ec86-b635-4a71-9eac-ae3d27890a2c",phase="Failed"} 0

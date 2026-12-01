@@ -1,0 +1,18 @@
+# HELP etcd_disk_backend_commit_duration_seconds The latency distributions of commit called by backend.
+# TYPE etcd_disk_backend_commit_duration_seconds histogram
+etcd_disk_backend_commit_duration_seconds_bucket{le="0.001"} 134
+etcd_disk_backend_commit_duration_seconds_bucket{le="0.002"} 275
+etcd_disk_backend_commit_duration_seconds_bucket{le="0.004"} 314
+etcd_disk_backend_commit_duration_seconds_sum 1.025734205
+etcd_disk_backend_commit_duration_seconds_count 342
+# HELP etcd_disk_wal_fsync_duration_seconds The latency distributions of fsync called by WAL.
+# TYPE etcd_disk_wal_fsync_duration_seconds histogram
+etcd_disk_wal_fsync_duration_seconds_bucket{le="0.001"} 761
+etcd_disk_wal_fsync_duration_seconds_bucket{le="0.002"} 898
+etcd_disk_wal_fsync_duration_seconds_bucket{le="0.004"} 957
+etcd_disk_wal_fsync_duration_seconds_sum 1.3252482180000011
+etcd_disk_wal_fsync_duration_seconds_count 987
+# HELP etcd_server_has_leader Whether or not a leader exists. 1 is existence, 0 is not.
+# TYPE etcd_server_has_leader gauge
+etcd_server_has_leader 1
+etcd_server_leader_changes_seen_total 1

@@ -1,0 +1,8 @@
+workqueue_adds_total{name="ClusterRoleAggregator"} 34
+workqueue_adds_total{name="DynamicCABundle-client-ca-bundle"} 1
+workqueue_adds_total{name="DynamicCABundle-csr-controller"} 5
+# HELP workqueue_depth [BETA] Current depth of workqueue
+# TYPE workqueue_depth gauge
+workqueue_depth{name="ClusterRoleAggregator"} 0
+workqueue_depth{name="DynamicCABundle-client-ca-bundle"} 0
+workqueue_depth{name="DynamicCABundle-csr-controller"} 0

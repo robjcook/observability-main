@@ -1,0 +1,21 @@
+# A least-privilege identity for reading component /metrics endpoints by hand.
+# system:monitoring is a built-in ClusterRole: GET on /metrics, /healthz, /livez,
+# /readyz, /statusz, /flagz and nodes/metrics, nothing else.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: metrics-reader
+  namespace: kube-system
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: metrics-reader
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: system:monitoring
+subjects:
+  - kind: ServiceAccount
+    name: metrics-reader
+    namespace: kube-system

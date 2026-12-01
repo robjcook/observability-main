@@ -1,0 +1,17 @@
+node_cpu_seconds_total{cpu="0",mode="idle"} 200.01
+node_cpu_seconds_total{cpu="0",mode="iowait"} 0.54
+node_cpu_seconds_total{cpu="0",mode="irq"} 0
+# HELP node_filesystem_avail_bytes Filesystem space available to non-root users in bytes.
+# TYPE node_filesystem_avail_bytes gauge
+node_filesystem_avail_bytes{device="/dev/vda1",device_error="",fstype="ext4",mountpoint="/etc/hostname"} 1.020218261504e+12
+node_filesystem_avail_bytes{device="/dev/vda1",device_error="",fstype="ext4",mountpoint="/etc/hosts"} 1.020218261504e+12
+node_filesystem_avail_bytes{device="/dev/vda1",device_error="",fstype="ext4",mountpoint="/etc/resolv.conf"} 1.020218261504e+12
+# HELP node_load1 1m load average.
+# TYPE node_load1 gauge
+node_load1 0.8
+# HELP node_memory_MemAvailable_bytes Memory information field MemAvailable_bytes.
+# TYPE node_memory_MemAvailable_bytes gauge
+node_memory_MemAvailable_bytes 6.297509888e+09
+# HELP node_memory_MemTotal_bytes Memory information field MemTotal_bytes.
+# TYPE node_memory_MemTotal_bytes gauge
+node_memory_MemTotal_bytes 8.319438848e+09

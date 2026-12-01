@@ -1,0 +1,20 @@
+# HELP container_cpu_usage_seconds_total Cumulative cpu time consumed in seconds.
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="",cpu="total",id="/",image="",name="",namespace="",pod=""} 15.772716 1796090191609
+container_cpu_usage_seconds_total{container="",cpu="total",id="/kubelet.slice/kubelet-kubepods.slice",image="",name="",namespace="",pod=""} 2.570088 1796090191626
+container_cpu_usage_seconds_total{container="",cpu="total",id="/kubelet.slice/kubelet-kubepods.slice/kubelet-kubepods-besteffort.slice",image="",name="",namespace="",pod=""} 0.781426 1796090187974
+# HELP container_memory_usage_bytes Current memory usage in bytes, including all memory regardless of when it was accessed
+# TYPE container_memory_usage_bytes gauge
+container_memory_usage_bytes{container="",id="/",image="",name="",namespace="",pod=""} 6.47061504e+08 1796090191609
+container_memory_usage_bytes{container="",id="/kubelet.slice/kubelet-kubepods.slice",image="",name="",namespace="",pod=""} 1.0399744e+08 1796090191626
+container_memory_usage_bytes{container="",id="/kubelet.slice/kubelet-kubepods.slice/kubelet-kubepods-besteffort.slice",image="",name="",namespace="",pod=""} 4.3016192e+07 1796090187974
+# HELP container_memory_working_set_bytes Current working set in bytes.
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="",id="/",image="",name="",namespace="",pod=""} 2.97746432e+08 1796090191609
+container_memory_working_set_bytes{container="",id="/kubelet.slice/kubelet-kubepods.slice",image="",name="",namespace="",pod=""} 1.03636992e+08 1796090191626
+container_memory_working_set_bytes{container="",id="/kubelet.slice/kubelet-kubepods.slice/kubelet-kubepods-besteffort.slice",image="",name="",namespace="",pod=""} 4.2881024e+07 1796090187974
+# HELP container_network_receive_bytes_total Cumulative count of bytes received
+# TYPE container_network_receive_bytes_total counter
+container_network_receive_bytes_total{container="",id="/",image="",interface="erspan0",name="",namespace="",pod=""} 0 1796090191609
+container_network_receive_bytes_total{container="",id="/",image="",interface="eth0",name="",namespace="",pod=""} 5.1441058e+07 1796090191609
+container_network_receive_bytes_total{container="",id="/",image="",interface="gre0",name="",namespace="",pod=""} 0 1796090191609
